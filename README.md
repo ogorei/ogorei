@@ -1,4 +1,4 @@
-# Hi, I'm Reina 👋
+# Hi, I'm Ray 👋
 
 ### Senior Frontend Engineer · 10+ Years in Software Development
 
